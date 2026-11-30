@@ -1,0 +1,11 @@
+{% extends 'home/base.html' %}
+
+{% block titulo %}Dia da semana{% endblock %}
+
+{% block conteudo %}
+    {% if dia %}
+        <h1>O dia {{ numero }} é {{ dia }}</h1>
+    {% else %}
+        <h1>Dia inválido</h1>
+    {% endif %}
+{% endblock %}
